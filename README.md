@@ -2,7 +2,9 @@
 
 This is a controller application to manage a martial arts tournament from signups to event and division assignments to the day-of running of the tournament.
 
-## Getting Started
+## Usage
+
+## Development
 
 ### 1. Intall Dependencies
 
